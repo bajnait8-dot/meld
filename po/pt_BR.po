@@ -19,8 +19,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: meld\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/meld/issues\n"
-"POT-Creation-Date: 2026-09-06 20:47+0000\n"
-"PO-Revision-Date: 2026-09-07 16:11-0300\n"
+"POT-Creation-Date: 2026-12-05 00:20+0000\n"
+"PO-Revision-Date: 2026-12-06 13:57-0300\n"
 "Last-Translator: Juliano de Souza Camargo <julianosc@pm.me>\n"
 "Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao/>\n"
 "Language: pt_BR\n"
@@ -28,10 +28,10 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Gtranslator 50.0\n"
+"X-Generator: Gtranslator 51.0\n"
 "X-Project-Style: gnome\n"
 
-#: bin/meld:273
+#: bin/meld:272
 #, c-format
 msgid "Meld requires %s."
 msgstr "Meld requer %s."
@@ -118,7 +118,7 @@ msgid "If true, any new indentation will use spaces instead of tabs."
 msgstr ""
 "Se verdadeiro, qualquer novo recuo vai usar espaços ao invés de tabulações."
 
-#: data/org.gnome.Meld.gschema.xml:89 meld/resources/ui/statusbar-menu.ui:5
+#: data/org.gnome.Meld.gschema.xml:89 meld/resources/ui/appwindow.ui:313
 msgid "Show line numbers"
 msgstr "Mostra números de linhas"
 
@@ -133,12 +133,8 @@ msgid "Highlight syntax"
 msgstr "Destaque de linha"
 
 #: data/org.gnome.Meld.gschema.xml:95
-msgid ""
-"Whether to highlight syntax in comparisons. Because of Meld’s own color "
-"highlighting, this is off by default."
-msgstr ""
-"Se deve destacar linhas nas comparações. Por causa do destaque de cores "
-"próprio do Meld, isso está desativado por padrão."
+msgid "Whether to highlight syntax in comparisons."
+msgstr "Se deve realçar a sintaxe em comparações."
 
 #: data/org.gnome.Meld.gschema.xml:99
 msgid "Color scheme to use for syntax highlighting"
@@ -174,7 +170,7 @@ msgstr ""
 "configuração, seja nenhuma (“none”), seja em qualquer caractere (“char”), "
 "seja apenas ao final das palavras (“word”)."
 
-#: data/org.gnome.Meld.gschema.xml:122 meld/resources/ui/statusbar-menu.ui:13
+#: data/org.gnome.Meld.gschema.xml:122 meld/resources/ui/appwindow.ui:321
 msgid "Highlight current line"
 msgstr "Destacar a linha atual"
 
@@ -576,328 +572,308 @@ msgstr ""
 msgid "Kai Willadsen"
 msgstr "Kai Willadsen"
 
-#: meld/resources/gtk/help-overlay.ui:14
-msgctxt "shortcut window"
-msgid "Windows and Tabs"
-msgstr "Janelas e abas"
-
-#: meld/resources/gtk/help-overlay.ui:19
-msgctxt "shortcut window"
-msgid "New comparison"
-msgstr "Nova comparação"
-
-#: meld/resources/gtk/help-overlay.ui:26
-msgctxt "shortcut window"
-msgid "Close a comparison"
-msgstr "Fecha uma comparação"
-
-#: meld/resources/gtk/help-overlay.ui:33
-msgctxt "shortcut window"
-msgid "Quit Meld"
-msgstr "Sai do Meld"
-
-#: meld/resources/gtk/help-overlay.ui:41
+#: meld/resources/shortcuts-dialog.ui:9
 msgctxt "shortcut window"
 msgid "General"
 msgstr "Geral"
 
-#: meld/resources/gtk/help-overlay.ui:46
+#: meld/resources/shortcuts-dialog.ui:13
+msgctxt "shortcut window"
+msgid "New comparison"
+msgstr "Nova comparação"
+
+#: meld/resources/shortcuts-dialog.ui:19
+msgctxt "shortcut window"
+msgid "Close a comparison"
+msgstr "Fecha uma comparação"
+
+#: meld/resources/shortcuts-dialog.ui:25
+msgctxt "shortcut window"
+msgid "Quit Meld"
+msgstr "Sai do Meld"
+
+#: meld/resources/shortcuts-dialog.ui:35
 msgctxt "shortcut window"
 msgid "Show help"
 msgstr "Mostra a ajuda"
 
-#: meld/resources/gtk/help-overlay.ui:53
+#: meld/resources/shortcuts-dialog.ui:41
 msgctxt "shortcut window"
 msgid "Show preferences"
 msgstr "Mostra as preferências"
 
-#: meld/resources/gtk/help-overlay.ui:60
+#: meld/resources/shortcuts-dialog.ui:47
 msgctxt "shortcut window"
 msgid "Keyboard shortcuts"
 msgstr "Atalhos de teclado"
 
-#: meld/resources/gtk/help-overlay.ui:68
+#: meld/resources/shortcuts-dialog.ui:54
 msgctxt "shortcut window"
 msgid "Open menu"
 msgstr "Abre o menu"
 
-#: meld/resources/gtk/help-overlay.ui:75
+#: meld/resources/shortcuts-dialog.ui:60
 msgctxt "shortcut window"
 msgid "Fullscreen"
 msgstr "Tela cheia"
 
-#: meld/resources/gtk/help-overlay.ui:84
-msgctxt "shortcut window"
-msgid "Common Actions"
-msgstr "Ações comuns"
-
-#: meld/resources/gtk/help-overlay.ui:89
+#: meld/resources/shortcuts-dialog.ui:70
 msgctxt "shortcut window"
 msgid "Stop the current action"
 msgstr "Interrompe a ação atual"
 
-#: meld/resources/gtk/help-overlay.ui:96
+#: meld/resources/shortcuts-dialog.ui:76
 msgctxt "shortcut window"
 msgid "Refresh comparison"
 msgstr "Atualiza a comparação"
 
-#: meld/resources/gtk/help-overlay.ui:103
+#: meld/resources/shortcuts-dialog.ui:82
 msgctxt "shortcut window"
 msgid "Open externally"
 msgstr "Abre externamente"
 
-#: meld/resources/gtk/help-overlay.ui:111
-msgctxt "shortcut window"
-msgid "Panes"
-msgstr "Painéis"
-
-#: meld/resources/gtk/help-overlay.ui:116
-msgctxt "shortcut window"
-msgid "Previous comparison pane"
-msgstr "Painel de comparação anterior"
-
-#: meld/resources/gtk/help-overlay.ui:123
-msgctxt "shortcut window"
-msgid "Next comparison pane"
-msgstr "Próximo painel de comparação"
-
-#: meld/resources/gtk/help-overlay.ui:130
-msgctxt "shortcut window"
-msgid "Swap left and right panes"
-msgstr "Troca os painéis esquerdo e direito"
-
-#: meld/resources/gtk/help-overlay.ui:139
-msgctxt "shortcut window"
-msgid "Changes"
-msgstr "Alterações"
-
-#: meld/resources/gtk/help-overlay.ui:144
-msgctxt "shortcut window"
-msgid "Go to previous change"
-msgstr "Vai para a alteração anterior"
-
-#: meld/resources/gtk/help-overlay.ui:151
-msgctxt "shortcut window"
-msgid "Go to next change"
-msgstr "Vai para a próxima alteração"
-
-#: meld/resources/gtk/help-overlay.ui:160
-msgctxt "shortcut window"
-msgid "Tabs"
-msgstr "Abas"
-
-#: meld/resources/gtk/help-overlay.ui:165
+#: meld/resources/shortcuts-dialog.ui:92
 msgctxt "shortcut window"
 msgid "Go to previous tab"
 msgstr "Vai para a aba anterior"
 
-#: meld/resources/gtk/help-overlay.ui:172
+#: meld/resources/shortcuts-dialog.ui:98
 msgctxt "shortcut window"
 msgid "Go to next tab"
 msgstr "Vai para a próxima aba"
 
-#: meld/resources/gtk/help-overlay.ui:179
+#: meld/resources/shortcuts-dialog.ui:104
 msgctxt "shortcut window"
 msgid "Switch to tab"
 msgstr "Alterna para aba"
 
-#: meld/resources/gtk/help-overlay.ui:186
+#: meld/resources/shortcuts-dialog.ui:110
 msgctxt "shortcut window"
 msgid "Move tab left"
 msgstr "Move uma aba para a esquerda"
 
-#: meld/resources/gtk/help-overlay.ui:193
+#: meld/resources/shortcuts-dialog.ui:116
 msgctxt "shortcut window"
 msgid "Move tab right"
 msgstr "Move uma aba para a direita"
 
-#: meld/resources/gtk/help-overlay.ui:202
+#: meld/resources/shortcuts-dialog.ui:126
+msgctxt "shortcut window"
+msgid "Previous comparison pane"
+msgstr "Painel de comparação anterior"
+
+#: meld/resources/shortcuts-dialog.ui:132
+msgctxt "shortcut window"
+msgid "Next comparison pane"
+msgstr "Próximo painel de comparação"
+
+#: meld/resources/shortcuts-dialog.ui:138
+msgctxt "shortcut window"
+msgid "Swap left and right panes"
+msgstr "Troca os painéis esquerdo e direito"
+
+#: meld/resources/shortcuts-dialog.ui:145
+msgctxt "shortcut window"
+msgid "Changes"
+msgstr "Alterações"
+
+#: meld/resources/shortcuts-dialog.ui:149
+msgctxt "shortcut window"
+msgid "Go to previous change"
+msgstr "Vai para a alteração anterior"
+
+#: meld/resources/shortcuts-dialog.ui:155
+msgctxt "shortcut window"
+msgid "Go to next change"
+msgstr "Vai para a próxima alteração"
+
+#: meld/resources/shortcuts-dialog.ui:162
 msgctxt "shortcut window"
 msgid "Editing"
 msgstr "Edição"
 
-#: meld/resources/gtk/help-overlay.ui:207
+#: meld/resources/shortcuts-dialog.ui:166
 msgctxt "shortcut window"
 msgid "Undo"
 msgstr "Desfaz"
 
-#: meld/resources/gtk/help-overlay.ui:214
+#: meld/resources/shortcuts-dialog.ui:172
 msgctxt "shortcut window"
 msgid "Redo"
 msgstr "Refaz"
 
-#: meld/resources/gtk/help-overlay.ui:221
+#: meld/resources/shortcuts-dialog.ui:178
 msgctxt "shortcut window"
 msgid "Cut"
 msgstr "Recorta"
 
-#: meld/resources/gtk/help-overlay.ui:228
+#: meld/resources/shortcuts-dialog.ui:184
 msgctxt "shortcut window"
 msgid "Copy"
 msgstr "Copia"
 
-#: meld/resources/gtk/help-overlay.ui:235
+#: meld/resources/shortcuts-dialog.ui:190
 msgctxt "shortcut window"
 msgid "Paste"
 msgstr "Cola"
 
-#: meld/resources/gtk/help-overlay.ui:242
+#: meld/resources/shortcuts-dialog.ui:196
 msgctxt "shortcut window"
 msgid "Find"
 msgstr "Localiza"
 
-#: meld/resources/gtk/help-overlay.ui:249
+#: meld/resources/shortcuts-dialog.ui:202
 msgctxt "shortcut window"
 msgid "Find Next"
 msgstr "Localiza próximo"
 
-#: meld/resources/gtk/help-overlay.ui:256
+#: meld/resources/shortcuts-dialog.ui:208
 msgctxt "shortcut window"
 msgid "Find Previous"
 msgstr "Localiza anterior"
 
-#: meld/resources/gtk/help-overlay.ui:263
+#: meld/resources/shortcuts-dialog.ui:214
 msgctxt "shortcut window"
 msgid "Replace"
 msgstr "Substituir"
 
-#: meld/resources/gtk/help-overlay.ui:270
+#: meld/resources/shortcuts-dialog.ui:220
 msgctxt "shortcut window"
 msgid "Go to line"
 msgstr "Ir para a linha"
 
-#: meld/resources/gtk/help-overlay.ui:279
+#: meld/resources/shortcuts-dialog.ui:227
 msgctxt "shortcut window"
 msgid "File comparison"
 msgstr "Comparação de arquivos"
 
-#: meld/resources/gtk/help-overlay.ui:284
+#: meld/resources/shortcuts-dialog.ui:231
 msgctxt "shortcut window"
 msgid "Save current file"
 msgstr "Salva o arquivo atual"
 
-#: meld/resources/gtk/help-overlay.ui:291
+#: meld/resources/shortcuts-dialog.ui:237
 msgctxt "shortcut window"
 msgid "Save current file to new path"
 msgstr "Salva o arquivo atual em novo caminho"
 
-#: meld/resources/gtk/help-overlay.ui:298
+#: meld/resources/shortcuts-dialog.ui:243
 msgctxt "shortcut window"
 msgid "Save all files in comparison"
 msgstr "Salva todos os arquivos na comparação"
 
-#: meld/resources/gtk/help-overlay.ui:305
+#: meld/resources/shortcuts-dialog.ui:249
 msgctxt "shortcut window"
 msgid "Previous conflict"
 msgstr "Conflito anterior"
 
-#: meld/resources/gtk/help-overlay.ui:312
+#: meld/resources/shortcuts-dialog.ui:255
 msgctxt "shortcut window"
 msgid "Next conflict"
 msgstr "Próximo conflito"
 
-#: meld/resources/gtk/help-overlay.ui:319
+#: meld/resources/shortcuts-dialog.ui:261
 msgctxt "shortcut window"
 msgid "Push change to left"
 msgstr "Leva a alteração atual para a esquerda"
 
-#: meld/resources/gtk/help-overlay.ui:326
+#: meld/resources/shortcuts-dialog.ui:267
 msgctxt "shortcut window"
 msgid "Push change to right"
 msgstr "Leva a alteração atual para a direita"
 
-#: meld/resources/gtk/help-overlay.ui:333
+#: meld/resources/shortcuts-dialog.ui:273
 msgctxt "shortcut window"
 msgid "Pull change from left"
 msgstr "Traz a alteração da esquerda"
 
-#: meld/resources/gtk/help-overlay.ui:340
+#: meld/resources/shortcuts-dialog.ui:279
 msgctxt "shortcut window"
 msgid "Pull change from right"
 msgstr "Traz a alteração da direita"
 
-#: meld/resources/gtk/help-overlay.ui:347
+#: meld/resources/shortcuts-dialog.ui:285
 msgctxt "shortcut window"
 msgid "Copy change above left"
 msgstr "Copia a alteração acima para a esquerda"
 
-#: meld/resources/gtk/help-overlay.ui:354
+#: meld/resources/shortcuts-dialog.ui:291
 msgctxt "shortcut window"
 msgid "Copy change below left"
 msgstr "Copia a alteração abaixo para a esquerda"
 
-#: meld/resources/gtk/help-overlay.ui:361
+#: meld/resources/shortcuts-dialog.ui:297
 msgctxt "shortcut window"
 msgid "Copy change above right"
 msgstr "Copia a alteração acima para a direita"
 
-#: meld/resources/gtk/help-overlay.ui:368
+#: meld/resources/shortcuts-dialog.ui:303
 msgctxt "shortcut window"
 msgid "Copy change below right"
 msgstr "Copia a alteração abaixo para a direita"
 
-#: meld/resources/gtk/help-overlay.ui:375
-#: meld/resources/gtk/help-overlay.ui:431
+#: meld/resources/shortcuts-dialog.ui:309
+#: meld/resources/shortcuts-dialog.ui:360
 msgctxt "shortcut window"
 msgid "Delete change"
 msgstr "Exclui a alteração"
 
-#: meld/resources/gtk/help-overlay.ui:382
+#: meld/resources/shortcuts-dialog.ui:315
 msgctxt "shortcut window"
 msgid "Show overview map"
 msgstr "Mostra o mapa de visão geral"
 
-#: meld/resources/gtk/help-overlay.ui:389
+#: meld/resources/shortcuts-dialog.ui:325
 msgctxt "shortcut window"
 msgid "Zoom in"
 msgstr "Amplia"
 
-#: meld/resources/gtk/help-overlay.ui:396
+#: meld/resources/shortcuts-dialog.ui:331
 msgctxt "shortcut window"
 msgid "Zoom out"
 msgstr "Diminui"
 
-#: meld/resources/gtk/help-overlay.ui:403
+#: meld/resources/shortcuts-dialog.ui:337
 msgctxt "shortcut window"
 msgid "Reset zoom"
 msgstr "Redefine a ampliação"
 
-#: meld/resources/gtk/help-overlay.ui:412
+#: meld/resources/shortcuts-dialog.ui:344
 msgctxt "shortcut window"
 msgid "Folder comparison"
 msgstr "Comparação de pastas"
 
-#: meld/resources/gtk/help-overlay.ui:417
+#: meld/resources/shortcuts-dialog.ui:348
 msgctxt "shortcut window"
 msgid "Copy to left"
 msgstr "Copia para a esquerda"
 
-#: meld/resources/gtk/help-overlay.ui:424
+#: meld/resources/shortcuts-dialog.ui:354
 msgctxt "shortcut window"
 msgid "Copy to right"
 msgstr "Copia para a direita"
 
-#: meld/resources/gtk/help-overlay.ui:438
+#: meld/resources/shortcuts-dialog.ui:366
 msgctxt "shortcut window"
 msgid "Expand the current folder"
 msgstr "Expande a pasta atual"
 
-#: meld/resources/gtk/help-overlay.ui:445
+#: meld/resources/shortcuts-dialog.ui:372
 msgctxt "shortcut window"
 msgid "Collapse the current folder"
 msgstr "Recolhe a pasta atual"
 
-#: meld/resources/gtk/help-overlay.ui:454
+#: meld/resources/shortcuts-dialog.ui:379
 msgctxt "shortcut window"
-msgid "Version control comparison"
-msgstr "Comparação de controle de versão"
+msgid "Version control"
+msgstr "Controle de versão"
 
-#: meld/resources/gtk/help-overlay.ui:459
+#: meld/resources/shortcuts-dialog.ui:383
 msgctxt "shortcut window"
 msgid "Commit to version control"
 msgstr "Faz commit para um controle de versão"
 
-#: meld/resources/gtk/help-overlay.ui:466
+#: meld/resources/shortcuts-dialog.ui:389
 msgctxt "shortcut window"
 msgid "Show/hide console output"
 msgstr "Mostra/oculta a saída de console"
@@ -938,150 +914,162 @@ msgstr "Filtros de arquivo"
 msgid "Text Filters"
 msgstr "Filtros de texto"
 
-#: meld/resources/ui/appwindow.ui:171
+#: meld/resources/ui/appwindow.ui:121
+msgid "Display"
+msgstr "Exibição"
+
+#: meld/resources/ui/appwindow.ui:177
 msgid "Save As…"
 msgstr "Salvar como…"
 
-#: meld/resources/ui/appwindow.ui:175
+#: meld/resources/ui/appwindow.ui:181
 msgid "Save A_ll"
 msgstr "Salvar _todos"
 
-#: meld/resources/ui/appwindow.ui:179
+#: meld/resources/ui/appwindow.ui:185
 msgid "Revert Files…"
 msgstr "Reverter arquivos…"
 
-#: meld/resources/ui/appwindow.ui:183 meld/resources/ui/dirdiff.ui:431
+#: meld/resources/ui/appwindow.ui:189 meld/resources/ui/dirdiff.ui:431
 msgid "_Open Externally"
 msgstr "_Abrir externamente"
 
-#: meld/resources/ui/appwindow.ui:190
+#: meld/resources/ui/appwindow.ui:196
 msgid "Refresh Comparison"
 msgstr "Atualizar comparação"
 
-#: meld/resources/ui/appwindow.ui:197
+#: meld/resources/ui/appwindow.ui:203
 msgid "_Find…"
 msgstr "_Localizar…"
 
-#: meld/resources/ui/appwindow.ui:201
+#: meld/resources/ui/appwindow.ui:207
 msgid "_Replace…"
 msgstr "_Substituir…"
 
-#: meld/resources/ui/appwindow.ui:207
+#: meld/resources/ui/appwindow.ui:213
 msgid "_View"
 msgstr "_Ver"
 
-#: meld/resources/ui/appwindow.ui:211
+#: meld/resources/ui/appwindow.ui:217
 msgid "Fullscreen"
 msgstr "Tela cheia"
 
-#: meld/resources/ui/appwindow.ui:215
+#: meld/resources/ui/appwindow.ui:221
 msgid "Overview Map"
 msgstr "Mapa de visão geral"
 
-#: meld/resources/ui/appwindow.ui:219
+#: meld/resources/ui/appwindow.ui:225
 msgid "Version Control Console"
 msgstr "Console de controle de versão"
 
-#: meld/resources/ui/appwindow.ui:223
+#: meld/resources/ui/appwindow.ui:229
 msgid "Lock Scrolling"
 msgstr "Bloquear rolagem"
 
-#: meld/resources/ui/appwindow.ui:230
+#: meld/resources/ui/appwindow.ui:236
 msgid "Zoom In"
 msgstr "Ampliar"
 
-#: meld/resources/ui/appwindow.ui:234
+#: meld/resources/ui/appwindow.ui:240
 msgid "Zoom Out"
 msgstr "Diminuir"
 
-#: meld/resources/ui/appwindow.ui:238
+#: meld/resources/ui/appwindow.ui:244
 msgid "Reset Zoom"
 msgstr "Redefinir a ampliação"
 
-#: meld/resources/ui/appwindow.ui:245
+#: meld/resources/ui/appwindow.ui:251
 msgid "Swap Panes"
 msgstr "Alternar painéis"
 
-#: meld/resources/ui/appwindow.ui:251
+#: meld/resources/ui/appwindow.ui:257
 msgid "_Comparison"
 msgstr "_Comparação"
 
-#: meld/resources/ui/appwindow.ui:253
+#: meld/resources/ui/appwindow.ui:259
 msgid "_Stop"
 msgstr "_Parar"
 
 # todas = alterações
-#: meld/resources/ui/appwindow.ui:259
+#: meld/resources/ui/appwindow.ui:265
 msgid "Merge All from _Left"
 msgstr "Mesclar todas da _esquerda"
 
-#: meld/resources/ui/appwindow.ui:263
+#: meld/resources/ui/appwindow.ui:269
 msgid "Merge All from _Right"
 msgstr "Mesclar todas da _direita"
 
 # todas = alterações
-#: meld/resources/ui/appwindow.ui:267
+#: meld/resources/ui/appwindow.ui:273
 msgid "Merge _All"
 msgstr "Mesclar _todas"
 
-#: meld/resources/ui/appwindow.ui:274
+#: meld/resources/ui/appwindow.ui:280
 msgid "Format as _Patch…"
 msgstr "_Formatar como patch…"
 
-#: meld/resources/ui/appwindow.ui:283
+#: meld/resources/ui/appwindow.ui:289
 msgid "_Preferences"
 msgstr "Preferê_ncias"
 
-#: meld/resources/ui/appwindow.ui:287
+#: meld/resources/ui/appwindow.ui:293
 msgid "Keyboard Shortcuts"
 msgstr "Atalhos de teclado"
 
-#: meld/resources/ui/appwindow.ui:291
+#: meld/resources/ui/appwindow.ui:297
 msgid "_Help"
 msgstr "Aj_uda"
 
-#: meld/resources/ui/appwindow.ui:295
+#: meld/resources/ui/appwindow.ui:301
 msgid "_About Meld"
 msgstr "_Sobre o Meld"
 
-#: meld/resources/ui/appwindow.ui:308
+#: meld/resources/ui/appwindow.ui:317 meld/resources/ui/preferences.ui:123
+msgid "Show whitespace"
+msgstr "Mostrar espaço em branco"
+
+#: meld/resources/ui/appwindow.ui:325
+msgid "Text wrapping"
+msgstr "Habilitar quebra de texto"
+
+#: meld/resources/ui/appwindow.ui:332
 msgid "File Status"
 msgstr "Status do arquivo"
 
-#: meld/resources/ui/appwindow.ui:310
+#: meld/resources/ui/appwindow.ui:334
 msgid "Same"
 msgstr "Igual"
 
-#: meld/resources/ui/appwindow.ui:314
+#: meld/resources/ui/appwindow.ui:338
 msgid "New"
 msgstr "Novo"
 
-#: meld/resources/ui/appwindow.ui:318 meld/resources/ui/appwindow.ui:341
+#: meld/resources/ui/appwindow.ui:342 meld/resources/ui/appwindow.ui:365
 #: meld/vc/_vc.py:93
 msgid "Modified"
 msgstr "Modificado"
 
-#: meld/resources/ui/appwindow.ui:328
+#: meld/resources/ui/appwindow.ui:352
 msgid "Ignore Filename Case"
 msgstr "Ignorar maiúsculas/minúsculas em nomes de arquivos"
 
-#: meld/resources/ui/appwindow.ui:332
+#: meld/resources/ui/appwindow.ui:356
 msgid "Normalize Unicode Paths"
 msgstr "Normalizar caminhos Unicode"
 
-#: meld/resources/ui/appwindow.ui:345
+#: meld/resources/ui/appwindow.ui:369
 msgid "Normal"
 msgstr "Normal"
 
-#: meld/resources/ui/appwindow.ui:349 meld/vc/_vc.py:87
+#: meld/resources/ui/appwindow.ui:373 meld/vc/_vc.py:87
 msgid "Unversioned"
 msgstr "Sem controle de versão"
 
-#: meld/resources/ui/appwindow.ui:353 meld/vc/_vc.py:86
+#: meld/resources/ui/appwindow.ui:377 meld/vc/_vc.py:86
 msgid "Ignored"
 msgstr "Ignorado"
 
-#: meld/resources/ui/appwindow.ui:360
+#: meld/resources/ui/appwindow.ui:384
 msgid "Flatten Folders"
 msgstr "Achatar pastas"
 
@@ -1111,8 +1099,8 @@ msgstr "Logs anteriores:"
 
 #: meld/resources/ui/commit-dialog.ui:85 meld/resources/ui/patch-dialog.ui:83
 #: meld/resources/ui/push-dialog.ui:12 meld/resources/ui/revert-dialog.ui:10
-#: meld/resources/ui/save-confirm-dialog.ui:15 meld/dirdiff.py:1304
-#: meld/iohelpers.py:71 meld/vcview.py:807
+#: meld/resources/ui/save-confirm-dialog.ui:15 meld/dirdiff.py:1292
+#: meld/iohelpers.py:70 meld/vcview.py:801
 msgid "_Cancel"
 msgstr "_Cancelar"
 
@@ -1326,7 +1314,7 @@ msgstr "Ativo"
 
 #. Create icon and filename CellRenderer
 #: meld/resources/ui/filter-list.ui:48 meld/resources/ui/vcview.ui:182
-#: meld/dirdiff.py:641
+#: meld/dirdiff.py:633
 msgid "Name"
 msgstr "Nome"
 
@@ -1347,7 +1335,7 @@ msgid "Remove selected filter"
 msgstr "Remove o filtro selecionado"
 
 #: meld/resources/ui/filter-list.ui:103 meld/resources/ui/vcview.ui:293
-#: meld/vcview.py:808
+#: meld/vcview.py:802
 msgid "_Remove"
 msgstr "_Remover"
 
@@ -1403,7 +1391,7 @@ msgstr "Voltou ao início"
 msgid "Replace _All"
 msgstr "Substituir _todos"
 
-#: meld/resources/ui/findbar.ui:144 meld/dirdiff.py:1306
+#: meld/resources/ui/findbar.ui:144 meld/dirdiff.py:1294
 msgid "_Replace"
 msgstr "_Substituir"
 
@@ -1574,10 +1562,6 @@ msgstr "Mostrar números de linhas"
 #: meld/resources/ui/preferences.ui:114
 msgid "Display line numbers next to each line of text"
 msgstr "Exibe números de linhas próximos a cada linha de texto"
-
-#: meld/resources/ui/preferences.ui:123 meld/resources/ui/statusbar-menu.ui:9
-msgid "Show whitespace"
-msgstr "Mostrar espaço em branco"
 
 #: meld/resources/ui/preferences.ui:130
 msgid "Indentation"
@@ -1786,10 +1770,6 @@ msgstr ""
 msgid "_Save"
 msgstr "_Salvar"
 
-#: meld/resources/ui/statusbar-menu.ui:17
-msgid "Text wrapping"
-msgstr "Habilitar quebra de texto"
-
 #: meld/resources/ui/vcview.ui:11
 msgid "Commit changes to version control"
 msgstr "Submete alterações para um controle de versão"
@@ -1891,47 +1871,53 @@ msgid "Mac OS (CR)"
 msgstr "Mac OS (CR)"
 
 #. Create file size CellRenderer
-#: meld/dirdiff.py:664 meld/ui/columnlist.py:43
+#: meld/dirdiff.py:655 meld/ui/columnlist.py:43
 msgid "Size"
 msgstr "Tamanho"
 
 #. Create date-time CellRenderer
-#: meld/dirdiff.py:672 meld/ui/columnlist.py:44
+#: meld/dirdiff.py:663 meld/ui/columnlist.py:44
 msgid "Modification time"
 msgstr "Hora da modificação"
 
 #. Create ISO-format date-time CellRenderer
-#: meld/dirdiff.py:680 meld/ui/columnlist.py:45
+#: meld/dirdiff.py:671 meld/ui/columnlist.py:45
 msgid "Modification time (ISO)"
 msgstr "Hora da modificação (ISO)"
 
 #. Create permissions CellRenderer
-#: meld/dirdiff.py:688 meld/ui/columnlist.py:46
+#: meld/dirdiff.py:679 meld/ui/columnlist.py:46
 msgid "Permissions"
 msgstr "Permissões"
 
-#: meld/dirdiff.py:976 meld/dirdiff.py:1006
+#: meld/dirdiff.py:931
+#, python-brace-format
+msgid "{folder_name} (scanning…)"
+msgstr "{folder_name} (escaneando…)"
+
+#: meld/dirdiff.py:964 meld/dirdiff.py:994
 #, python-brace-format
 msgid "Scanning {folder}"
 msgstr "Escaneando {folder}"
 
-#: meld/dirdiff.py:1145
+#: meld/dirdiff.py:1133
 msgid "Done"
 msgstr "Pronto"
 
-#: meld/dirdiff.py:1157
+#: meld/dirdiff.py:1145
+#, python-brace-format
 msgid "Folder {} is being compared to itself"
 msgstr "Pasta {} sendo comparada consigo própria"
 
-#: meld/dirdiff.py:1165
+#: meld/dirdiff.py:1153
 msgid "Folders have no differences"
 msgstr "As pastas têm nenhuma diferença"
 
-#: meld/dirdiff.py:1166
+#: meld/dirdiff.py:1154
 msgid "Contents of scanned files in folders are identical."
 msgstr "Conteúdos de arquivos verificados em pastas são idênticos."
 
-#: meld/dirdiff.py:1168
+#: meld/dirdiff.py:1156
 msgid ""
 "Scanned files in folders appear identical, but contents have not been "
 "scanned."
@@ -1939,47 +1925,47 @@ msgstr ""
 "Arquivos verificados em pastas parecem ser idênticos, mas conteúdos não "
 "foram verificados."
 
-#: meld/dirdiff.py:1172
+#: meld/dirdiff.py:1160
 msgid "File filters are in use, so not all files have been scanned."
 msgstr ""
 "Filtros de arquivo estão em uso, portanto nem todos os arquivos foram "
 "verificados."
 
-#: meld/dirdiff.py:1175
+#: meld/dirdiff.py:1163
 msgid "Text filters are in use and may be masking content differences."
 msgstr ""
 "Filtros de texto estão sendo usados e podem estar escondendo diferenças no "
 "conteúdo."
 
-#: meld/dirdiff.py:1191 meld/filediff.py:2169
+#: meld/dirdiff.py:1179 meld/filediff.py:2172
 msgid "Hide"
 msgstr "Ocultar"
 
-#: meld/dirdiff.py:1193 meld/filediff.py:2171 meld/filediff.py:2201
-#: meld/filediff.py:2203 meld/filediff.py:2227 meld/ui/msgarea.py:140
-#: meld/ui/msgarea.py:152
+#: meld/dirdiff.py:1181 meld/filediff.py:2174 meld/filediff.py:2204
+#: meld/filediff.py:2206 meld/filediff.py:2230 meld/ui/msgarea.py:139
+#: meld/ui/msgarea.py:151
 msgid "Hi_de"
 msgstr "Ocu_ltar"
 
-#: meld/dirdiff.py:1204
+#: meld/dirdiff.py:1192
 msgid "Multiple errors occurred while scanning this folder"
 msgstr "Ocorreram vários erros ao escanear este diretório"
 
-#: meld/dirdiff.py:1205
+#: meld/dirdiff.py:1193
 msgid "Files with invalid encodings found"
 msgstr "Arquivos com codificações inválidas encontrados"
 
-#: meld/dirdiff.py:1208
+#: meld/dirdiff.py:1196
 msgid "Some files were in an incorrect encoding. The names are something like:"
 msgstr ""
 "Alguns arquivos estavam com uma codificação incorreta. Os nomes são algo "
 "como:"
 
-#: meld/dirdiff.py:1210
+#: meld/dirdiff.py:1198
 msgid "Files hidden by case insensitive comparison"
 msgstr "Arquivos ocultos pela comparação não sensível a maiusculização"
 
-#: meld/dirdiff.py:1213
+#: meld/dirdiff.py:1201
 msgid ""
 "You are running a case insensitive comparison on a case sensitive "
 "filesystem. The following files in this folder are hidden:"
@@ -1988,11 +1974,11 @@ msgstr ""
 "minúsculas em um sistema de arquivos que diferencia. Os seguintes arquivos "
 "neste diretório ficam ocultos:"
 
-#: meld/dirdiff.py:1217
+#: meld/dirdiff.py:1205
 msgid "Files had mismatched leading or trailing whitespace"
 msgstr "Arquivos com diferenças quanto aos espaços no início ou no final"
 
-#: meld/dirdiff.py:1220
+#: meld/dirdiff.py:1208
 msgid ""
 "This comparison found some files that differed only in leading or trailing "
 "whitespace. Their names appear as:"
@@ -2000,17 +1986,17 @@ msgstr ""
 "Esta comparação encontrou alguns arquivos que diferem apenas quanto aos "
 "espaços no início ou no final. Seus nomes aparecem como:"
 
-#: meld/dirdiff.py:1231
+#: meld/dirdiff.py:1219
 #, python-brace-format
 msgid "“{first_file}” hidden by “{second_file}”"
 msgstr "“{first_file}” ocultado por “{second_file}”"
 
-#: meld/dirdiff.py:1315
+#: meld/dirdiff.py:1303
 #, python-format
 msgid "Replace folder “%s”?"
 msgstr "Substituir pasta “%s”?"
 
-#: meld/dirdiff.py:1317
+#: meld/dirdiff.py:1305
 #, python-format
 msgid ""
 "Another folder with the same name already exists in “%s”.\n"
@@ -2019,11 +2005,11 @@ msgstr ""
 "Uma outra pasta com o mesmo nome já existe em “%s”.\n"
 "Se você substituir a pasta existente, todos os arquivos nela serão perdidos."
 
-#: meld/dirdiff.py:1332
+#: meld/dirdiff.py:1320
 msgid "Error copying file"
 msgstr "Erro ao copiar arquivo"
 
-#: meld/dirdiff.py:1333
+#: meld/dirdiff.py:1321
 #, python-brace-format
 msgid ""
 "Couldn’t copy {source}\n"
@@ -2036,27 +2022,37 @@ msgstr ""
 "\n"
 "{error}"
 
-#: meld/dirdiff.py:1950
+#: meld/dirdiff.py:1359 meld/vcview.py:829
+#, python-brace-format
+msgid "Error deleting {}"
+msgstr "Erro ao excluir {}"
+
+#: meld/dirdiff.py:1922
 msgid "No folder"
 msgstr "Nenhum pasta"
 
-#: meld/dirdiff.py:1963
+#: meld/dirdiff.py:1935
 msgid "Folder comparison:"
 msgstr "Comparação de pastas:"
 
-#: meld/externalhelpers.py:130
+#: meld/externalhelpers.py:127
 msgid "Failed to launch custom editor"
 msgstr "Falha ao iniciar o editor personalizado"
 
-#: meld/externalhelpers.py:140
+#: meld/externalhelpers.py:137
 msgid "Unsupported file type"
 msgstr "Tipo de arquivo não suportado"
 
-#: meld/filediff.py:1250
+#: meld/externalhelpers.py:139
+#, python-brace-format
+msgid "External opening of files of type “{file_type}” is not supported"
+msgstr "Não há suporte para abrir arquivos do tipo “{file_type}” externamente"
+
+#: meld/filediff.py:1252
 msgid "Comparison results will be inaccurate"
 msgstr "Resultados da comparação será imprecisa"
 
-#: meld/filediff.py:1252
+#: meld/filediff.py:1254
 msgid ""
 "A filter changed the number of lines in the file, which is unsupported. The "
 "comparison will not be accurate."
@@ -2064,30 +2060,30 @@ msgstr ""
 "Um filtro alterou o número de linhas no arquivo, não havendo suporte a essa "
 "alteração. A comparação pode não ser precisa."
 
-#: meld/filediff.py:1294
+#: meld/filediff.py:1296
 msgid "Mark conflict as resolved?"
 msgstr "Marcar como resolvido?"
 
-#: meld/filediff.py:1296
+#: meld/filediff.py:1298
 msgid ""
 "If the conflict was resolved successfully, you may mark it as resolved now."
 msgstr ""
 "Se o conflito foi resolvido com sucesso, você pode marcá-lo como resolvido "
 "agora."
 
-#: meld/filediff.py:1300
+#: meld/filediff.py:1302
 msgid "Cancel"
 msgstr "Cancelar"
 
-#: meld/filediff.py:1301
+#: meld/filediff.py:1303
 msgid "Mark _Resolved"
 msgstr "Marcar como _resolvido"
 
-#: meld/filediff.py:1580 meld/imagediff.py:241
+#: meld/filediff.py:1582 meld/imagediff.py:251
 msgid "File comparison:"
 msgstr "Comparação de arquivos:"
 
-#: meld/filediff.py:1726
+#: meld/filediff.py:1728
 #, python-brace-format
 msgid ""
 "Line {line_number} exceeded maximum line length ({line_length} > "
@@ -2101,46 +2097,47 @@ msgstr ""
 "Carregar arquivos com linhas muito longas pode tornar Meld lento ou "
 "irresponsivo."
 
-#: meld/filediff.py:1776
+#: meld/filediff.py:1778
 #, python-format
 msgid "There was a problem opening the file “%s”."
 msgstr "Ocorreu um problema ao abrir o arquivo “%s”."
 
-#: meld/filediff.py:1803
+#: meld/filediff.py:1805
 #, python-format
 msgid "File %s appears to be a binary file."
 msgstr "O arquivo %s parece ser um arquivo binário."
 
-#: meld/filediff.py:1804
+#: meld/filediff.py:1806
 msgid "Do you want to open the file using the default application?"
 msgstr "Você gostaria de abrir o arquivo usando o aplicativo padrão?"
 
-#: meld/filediff.py:1809
+#: meld/filediff.py:1811
 msgid "Open"
 msgstr "Abrir"
 
-#: meld/filediff.py:1914
+#: meld/filediff.py:1916
 #, python-format
 msgid "File %s has changed on disk"
 msgstr "O arquivo %s foi alterado em disco"
 
-#: meld/filediff.py:1915
+#: meld/filediff.py:1917
 msgid "Do you want to reload the file?"
 msgstr "Deseja recarregar o arquivo?"
 
-#: meld/filediff.py:1920
+#: meld/filediff.py:1922
 msgid "_Reload"
 msgstr "_Recarregar"
 
-#: meld/filediff.py:2121
+#: meld/filediff.py:2124
+#, python-brace-format
 msgid "File {} is being compared to itself"
 msgstr "Arquivo {} sendo comparado consigo próprio"
 
-#: meld/filediff.py:2132
+#: meld/filediff.py:2135
 msgid "Files are identical"
 msgstr "Os arquivos são idênticos"
 
-#: meld/filediff.py:2146
+#: meld/filediff.py:2149
 msgid ""
 "Text filters are being used, and may be masking differences between files. "
 "Would you like to compare the unfiltered files?"
@@ -2148,11 +2145,11 @@ msgstr ""
 "Filtros de texto estão sendo usados e podem estar escondendo diferenças "
 "entre os arquivos. Você gostaria de comparar os arquivos sem filtro?"
 
-#: meld/filediff.py:2152
+#: meld/filediff.py:2155
 msgid "Files differ in line endings only"
 msgstr "Arquivos se diferenciam nos fins de linha apenas"
 
-#: meld/filediff.py:2154
+#: meld/filediff.py:2157
 #, python-format
 msgid ""
 "Files are identical except for differing line endings:\n"
@@ -2161,15 +2158,15 @@ msgstr ""
 "Arquivos são idênticos, exceto pela diferença entre fins de linha:\n"
 "%s"
 
-#: meld/filediff.py:2174
+#: meld/filediff.py:2177
 msgid "Show without filters"
 msgstr "Mostrar sem filtros"
 
-#: meld/filediff.py:2193
+#: meld/filediff.py:2196
 msgid "Change highlighting incomplete"
 msgstr "Alteração de destaque incompleta"
 
-#: meld/filediff.py:2195
+#: meld/filediff.py:2198
 msgid ""
 "Some changes were not highlighted because they were too large. You can force "
 "Meld to take longer to highlight larger changes, though this may be slow."
@@ -2178,23 +2175,23 @@ msgstr ""
 "grandes. Você pode forçar o Meld a levar mais tempo para destacar alterações "
 "longas, porém isso pode ser bem lento."
 
-#: meld/filediff.py:2204
+#: meld/filediff.py:2207
 msgid "Keep highlighting"
 msgstr "Manter destaque"
 
-#: meld/filediff.py:2206
+#: meld/filediff.py:2209
 msgid "_Keep highlighting"
 msgstr "_Manter destaque"
 
-#: meld/filediff.py:2228
+#: meld/filediff.py:2231
 msgid "_Load anyway"
 msgstr "_Carregar mesmo assim"
 
-#: meld/filediff.py:2239
+#: meld/filediff.py:2242
 msgid "Saving failed"
 msgstr "Salvamento falhou"
 
-#: meld/filediff.py:2241
+#: meld/filediff.py:2244
 msgid ""
 "Please consider copying any critical changes to another program or file to "
 "avoid data loss."
@@ -2202,36 +2199,37 @@ msgstr ""
 "Por favor, considere copiar quaisquer alterações críticas para outro "
 "programa ou arquivo para evita perda de dados."
 
-#: meld/filediff.py:2250
+#: meld/filediff.py:2253
 msgid "Save Left Pane As"
 msgstr "Salvar o painel esquerdo como"
 
-#: meld/filediff.py:2252
+#: meld/filediff.py:2255
 msgid "Save Middle Pane As"
 msgstr "Salvar o painel do meio como"
 
-#: meld/filediff.py:2254
+#: meld/filediff.py:2257
 msgid "Save Right Pane As"
 msgstr "Salvar o painel direito como"
 
-#: meld/filediff.py:2275
+#: meld/filediff.py:2278
 #, python-format
 msgid "File %s has changed on disk since it was opened"
 msgstr "O arquivo %s foi alterado em disco após ter sido aberto"
 
-#: meld/filediff.py:2278
+#: meld/filediff.py:2281
 msgid "If you save it, any external changes will be lost."
 msgstr "Se você não salvá-lo, quaisquer alterações externas serão perdidas."
 
-#: meld/filediff.py:2282
+#: meld/filediff.py:2285
 msgid "Save Anyway"
 msgstr "Salvar mesmo assim"
 
-#: meld/filediff.py:2283
+#: meld/filediff.py:2286
 msgid "Don’t Save"
 msgstr "Não salvar"
 
-#: meld/filediff.py:2321
+#: meld/filediff.py:2324
+#, python-brace-format
 msgid ""
 "File “{}” contains characters that can’t be encoded using its current "
 "encoding “{}”."
@@ -2239,7 +2237,7 @@ msgstr ""
 "O arquivo “{}” contém caracteres que não pode ser codificado usando "
 "codificação “{}”."
 
-#: meld/filediff.py:2325 meld/patchdialog.py:127
+#: meld/filediff.py:2328 meld/patchdialog.py:127
 #, python-format
 msgid ""
 "Couldn’t save file due to:\n"
@@ -2248,16 +2246,16 @@ msgstr ""
 "Não foi possível salvar o arquivo pois:\n"
 "%s"
 
-#: meld/filediff.py:2328 meld/patchdialog.py:126
+#: meld/filediff.py:2331 meld/patchdialog.py:126
 #, python-format
 msgid "Could not save file %s."
 msgstr "Não foi possível salvar o arquivo %s."
 
-#: meld/filediff.py:2746
+#: meld/filediff.py:2749
 msgid "Live comparison updating disabled"
 msgstr "Atualização em tempo real de comparação desabilitada"
 
-#: meld/filediff.py:2748
+#: meld/filediff.py:2751
 msgid ""
 "Live updating of comparisons is disabled when synchronization points are "
 "active. You can still manually refresh the comparison, and live updates will "
@@ -2268,19 +2266,19 @@ msgstr ""
 "e atualizações em tempo real serão resumidas quando os pontos de "
 "sincronização estiverem limpos."
 
-#: meld/filediff.py:2788
+#: meld/filediff.py:2791
 msgid "Can't swap unsaved files"
 msgstr "Não é possível trocar arquivos não salvos."
 
-#: meld/filediff.py:2789
+#: meld/filediff.py:2792
 msgid "Files must be saved to disk before swapping panes."
 msgstr "Os arquivos precisam ser salvos em disco antes de trocar de painéis."
 
-#: meld/filediff.py:2795
+#: meld/filediff.py:2798
 msgid "Can't swap version control comparisons"
 msgstr "Não é possível trocar comparações de controle de versão"
 
-#: meld/filediff.py:2796
+#: meld/filediff.py:2799
 msgid "Swapping panes is not supported in version control mode."
 msgstr "Não há suporte a troca de painéis em modo de controle de versão."
 
@@ -2296,11 +2294,13 @@ msgstr "Não é um arquivo ou diretório"
 msgid "Delete Permanently?"
 msgstr "Excluir permanentemente?"
 
-#: meld/iohelpers.py:68
-msgid "Do you want to delete it permanently?"
-msgstr "Deseja exclui-lo permanentemente?"
+#: meld/iohelpers.py:67
+#, python-brace-format
+msgid "“{}” can’t be put in the trash. Do you want to delete it permanently?"
+msgstr ""
+"“{}” não pode ser colocado na lixeira. Você deseja excluí-lo permanentemente?"
 
-#: meld/iohelpers.py:72
+#: meld/iohelpers.py:71
 msgid "_Delete Permanently"
 msgstr "_Excluir permanentemente"
 
@@ -2423,7 +2423,8 @@ msgstr "Erro ao ler arquivo de comparação salvo"
 msgid "invalid path or URI “%s”"
 msgstr "caminho inválido ou URI “%s”"
 
-#: meld/meldapp.py:402
+#: meld/meldapp.py:405
+#, python-brace-format
 msgid "remote folder “{}” not supported"
 msgstr "sem suporte à pasta remota “{}”"
 
@@ -2432,7 +2433,7 @@ msgstr "sem suporte à pasta remota “{}”"
 msgid "<unnamed>"
 msgstr "<sem nome>"
 
-#: meld/meldwindow.py:137
+#: meld/meldwindow.py:139
 msgid "Filename"
 msgstr "Nome de arquivo"
 
@@ -2450,11 +2451,17 @@ msgstr "Não foi possível comparar uma mistura de arquivos e diretórios"
 msgid "Failed to mount archive"
 msgstr "Falhou ao montar arquivo"
 
-#: meld/meldwindow.py:508
+#: meld/meldwindow.py:449
+#, python-brace-format
+msgid "Error mounting archive {uri}: {error}"
+msgstr "Erro ao montar o arquivo {uri}: {error}"
+
+#: meld/meldwindow.py:510
 msgid "Cannot compare a non-existent file"
 msgstr "Não foi possível comparar arquivo não existente"
 
-#: meld/misc.py:107
+#: meld/misc.py:101
+#, python-brace-format
 msgid ""
 "{}\n"
 "\n"
@@ -2466,7 +2473,7 @@ msgstr ""
 "O Meld encontrou um erro crítico na execução:\n"
 "{}"
 
-#: meld/misc.py:159
+#: meld/misc.py:153
 msgid "[None]"
 msgstr "[Nenhum]"
 
@@ -2546,11 +2553,12 @@ msgstr "Remoto, mesclagem, local"
 msgid "Local, merge, remote"
 msgstr "Local, mesclagem, remoto"
 
-#: meld/recent.py:110
+#: meld/recent.py:109
 msgid "Version control:"
 msgstr "Controle de versão:"
 
 #: meld/style.py:163
+#, python-brace-format
 msgid "Couldn’t find color scheme details for {}; this is a bad install"
 msgstr ""
 "Não foi possível localizar detalhes de esquema de cores para {}; esta "
@@ -2579,15 +2587,9 @@ msgstr "Arquivo sem nome"
 msgid "Ln {line}, Col {column}"
 msgstr "Lin {line}, Col {column}"
 
-#: meld/ui/statusbar.py:160
+#: meld/ui/statusbar.py:159
 msgid "Line you want to move the cursor to"
 msgstr "Linha para onde você deseja mover o cursor"
-
-#. TRANSLATORS: This is the status bar label for a group of settings,
-#. such as text wrapping, show line numbers, whitespace, etc.
-#: meld/ui/statusbar.py:272
-msgid "Display"
-msgstr "Exibição"
 
 #: meld/ui/vcdialogs.py:58
 msgid "No files will be committed"
@@ -2615,16 +2617,16 @@ msgid_plural "%d branches"
 msgstr[0] "%d ramo"
 msgstr[1] "%d ramos"
 
-#: meld/vc/git.py:374
+#: meld/vc/git.py:373
 #, python-brace-format
 msgid "Mode changed from {old_mode} to {new_mode}"
 msgstr "Modo alterado de {old_mode} para {new_mode}"
 
-#: meld/vc/git.py:384
+#: meld/vc/git.py:382
 msgid "Partially staged"
 msgstr "Apresentados (staged) parcialmente"
 
-#: meld/vc/git.py:384
+#: meld/vc/git.py:382
 msgid "Staged"
 msgstr "Apresentados (staged)"
 
@@ -2689,101 +2691,131 @@ msgstr "Escaneando…"
 
 #. Translators: This error message is shown when no
 #. repository of this type is found.
-#: meld/vcview.py:355
+#: meld/vcview.py:353
 #, python-format
 msgid "%(name)s (not found)"
 msgstr "%(name)s (não encontrado)"
 
 #. Translators: This error message is shown when a version
 #. control binary isn't installed.
-#: meld/vcview.py:359
+#: meld/vcview.py:357
 #, python-format
 msgid "%(name)s (%(cmd)s not installed)"
 msgstr "%(name)s (%(cmd)s não instalado)"
 
 #. Translators: This error message is shown when a version
 #. controlled repository is invalid.
-#: meld/vcview.py:363
+#: meld/vcview.py:361
 #, python-format
 msgid "%(name)s (invalid repository)"
 msgstr "%(name)s (repositório inválido)"
 
-#: meld/vcview.py:377
+#: meld/vcview.py:375
 msgid "No valid version control system found in this folder"
 msgstr "Nenhum sistema de controle de versão válido localizado nesta pasta"
 
-#: meld/vcview.py:379
+#: meld/vcview.py:377
 msgid "Choose which version control system to use"
 msgstr "Escolha qual sistema de controle de versão a ser usado"
 
 #. TRANSLATORS: This is the name of the version control
 #. system being used, e.g., "Git" or "Subversion"
-#: meld/vcview.py:440
+#: meld/vcview.py:438
 #, python-brace-format
 msgid "{vc} comparison:"
 msgstr "Comparação {vc}"
 
 #. Initial yield so when we add this to our tasks, we don't
 #. create iterators that may be invalidated.
-#: meld/vcview.py:456
+#: meld/vcview.py:454
 msgid "Scanning repository"
 msgstr "Escaneando repositório"
 
-#: meld/vcview.py:484
+#: meld/vcview.py:482
 #, python-format
 msgid "Scanning %s"
 msgstr "Escaneando %s"
 
-#: meld/vcview.py:523
+#: meld/vcview.py:521
 msgid "(Empty)"
 msgstr "(Vazio)"
 
-#: meld/vcview.py:568
+#: meld/vcview.py:566
 #, python-format
 msgid "%s — local"
 msgstr "%s — local"
 
-#: meld/vcview.py:569
+#: meld/vcview.py:567
 #, python-format
 msgid "%s — remote"
 msgstr "%s — remoto"
 
-#: meld/vcview.py:580
+#: meld/vcview.py:578
 #, python-format
 msgid "%s (local, merge, remote)"
 msgstr "%s (local, mesclagem, remoto)"
 
-#: meld/vcview.py:588
+#: meld/vcview.py:586
 #, python-format
 msgid "%s (remote, merge, local)"
 msgstr "%s (remoto, mesclagem, local)"
 
-#: meld/vcview.py:598
+#: meld/vcview.py:596
 #, python-format
 msgid "%s — repository"
 msgstr "%s — repositório"
 
-#: meld/vcview.py:604
+#: meld/vcview.py:602
 #, python-format
 msgid "%s (working, repository)"
 msgstr "%s (em trabalho, repositório)"
 
-#: meld/vcview.py:608
+#: meld/vcview.py:606
 #, python-format
 msgid "%s (repository, working)"
 msgstr "%s (repositório, em trabalho)"
 
-#: meld/vcview.py:801
+#: meld/vcview.py:795
 msgid "Remove folder and all its files?"
 msgstr "Remover pasta e todos seus arquivos?"
 
-#: meld/vcview.py:803
+#: meld/vcview.py:797
 msgid ""
 "This will remove all selected files and folders, and all files within any "
 "selected folders, from version control."
 msgstr ""
 "Isso vai remover todos os arquivos e pastas selecionados, e todos arquivos "
 "dentro de quaisquer pastas selecionadas, do controle de versão."
+
+#~ msgid ""
+#~ "Whether to highlight syntax in comparisons. Because of Meld’s own color "
+#~ "highlighting, this is off by default."
+#~ msgstr ""
+#~ "Se deve destacar linhas nas comparações. Por causa do destaque de cores "
+#~ "próprio do Meld, isso está desativado por padrão."
+
+#~ msgctxt "shortcut window"
+#~ msgid "Windows and Tabs"
+#~ msgstr "Janelas e abas"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Common Actions"
+#~ msgstr "Ações comuns"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Panes"
+#~ msgstr "Painéis"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Tabs"
+#~ msgstr "Abas"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Version control comparison"
+#~ msgstr "Comparação de controle de versão"
+
+#~ msgid "Do you want to delete it permanently?"
+#~ msgstr "Deseja exclui-lo permanentemente?"
 
 #~ msgid "Swap Left and Right Panes"
 #~ msgstr "Inverter painéis esquerdo e direito"
@@ -2893,19 +2925,8 @@ msgstr ""
 #~ msgstr "_Fechar sem salvar"
 
 #, python-brace-format
-#~ msgid "{filename} (scanning…)"
-#~ msgstr "{filename} (escaneando…)"
-
-#, python-brace-format
 #~ msgid "[{label}] Done"
 #~ msgstr "[{label}] Concluído"
-
-#~ msgid "Error deleting {}"
-#~ msgstr "Erro ao excluir {}"
-
-#, python-brace-format
-#~ msgid "External opening of files of type {file_type} is not supported"
-#~ msgstr "Não há suporte para abrir arquivos do tipo {file_type} externamente"
 
 #, python-format
 #~ msgid "[%s] Merging files"
@@ -2914,12 +2935,6 @@ msgstr ""
 #, python-format
 #~ msgid "[%s] Computing differences"
 #~ msgstr "[%s] Analisando diferenças"
-
-#~ msgid ""
-#~ "“{}” can’t be put in the trash. Do you want to delete it immediately?"
-#~ msgstr ""
-#~ "“{}” não pode ser colocado na lixeira. Você deseja excluí-lo "
-#~ "imediatamente?"
 
 #~ msgid "This remote location does not support sending items to the trash."
 #~ msgstr ""
